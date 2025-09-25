@@ -21,16 +21,18 @@ const students: IStudent[] = [];
 students.push(
   {
     name: "Evegenii",
-    numberOfSkippedHWs: 0,
+    numberOfSkippedHWs: 0
   },
   {
     name: "Yliana",
-    numberOfSkippedHWs: 1,
+    numberOfSkippedHWs: 1
   },
   new StudentClass("Alex", 2),
   storedStudent,
   studentData
 );
+
+const a = 1;
 
 students.forEach((student) => console.log(allFunctions.getStudentInfo(student)));
 console.log(allFunctions.add(2, 3));
@@ -45,3 +47,5 @@ const positivesPath = path.join(dataDir, "positives.json");
 const negativesPath = path.join(dataDir, "negatives.json");
 fs.writeFileSync(positivesPath, JSON.stringify(positives));
 fs.writeFileSync(negativesPath, JSON.stringify(negatives));
+
+console.log(1 == 1);

@@ -11,5 +11,5 @@ export function add(a: number, b: number) {
 export const STATUSES = {
   pending: "pending",
   inProgress: "inProgress",
-  done: "done",
+  done: "done"
 };
