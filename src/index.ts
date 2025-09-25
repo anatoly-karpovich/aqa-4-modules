@@ -33,6 +33,7 @@ students.push(
 );
 
 const a = 1;
+console.log(a);
 
 students.forEach((student) => console.log(allFunctions.getStudentInfo(student)));
 console.log(allFunctions.add(2, 3));
@@ -48,4 +49,4 @@ const negativesPath = path.join(dataDir, "negatives.json");
 fs.writeFileSync(positivesPath, JSON.stringify(positives));
 fs.writeFileSync(negativesPath, JSON.stringify(negatives));
 
-console.log(1 == 1);
+console.log(1 === 1);

@@ -2,6 +2,14 @@
   "name": "project",
   "version": "1.0.0",
   "main": "index.js",
+  "lint-staged": {
+    "packages/**/src/**/*.{ts,tsx,js,jsx}": [
+      "eslint --fix"
+    ],
+    "packages/**/src/**/*.{ts,tsx,js,jsx,json,md,yml,yaml,css,scss}": [
+      "prettier --write"
+    ]
+  },
   "scripts": {
     "build": "npx tsc",
     "start": "node dist/index.js",
@@ -32,6 +40,7 @@
     "typescript-eslint": "^8.44.1"
   },
   "dependencies": {
+    "lint-staged": "^16.2.1",
     "lodash": "^4.17.21"
   }
 }
